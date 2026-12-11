@@ -1,0 +1,16 @@
+[
+    {
+        "tanggal": "2026-12-11",
+        "jenis": "pemasukan",
+        "kategori": "Gaji",
+        "nominal": 100000000.0,
+        "catatan": "dana crypto"
+    },
+    {
+        "tanggal": "2026-12-11",
+        "jenis": "pengeluaran",
+        "kategori": "makan",
+        "nominal": 30000000.0,
+        "catatan": "kebutuhan hidup"
+    }
+]
