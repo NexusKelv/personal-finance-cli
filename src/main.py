@@ -16,7 +16,7 @@ def main():
         print(f"Saldo Saat Ini: Rp {saldo:,.0f}")
         print("1. Tambah Transaksi")
         print("2. Lihat Riwayat")
-        print("3. Konversi Saldo ke USD")
+        print("3. Konversi Saldo ke USD & EUR")
         print("4. Keluar")
         
         pilihan = input("Pilih menu (1-4): ")
@@ -48,11 +48,15 @@ def main():
                 
         elif pilihan == "3":
             print("Mengambil kurs terbaru...")
-            hasil = convert_idr(saldo, "USD")
-            if hasil is not None:
-                print(f"Saldo setara dengan: ${hasil:,.2f} USD")
+            hasil_usd = convert_idr(saldo, "USD")
+            hasil_eur = convert_idr(saldo, "EUR")
+            
+            if hasil_usd is not None and hasil_eur is not None:
+                print(f"Saldo setara dengan: ${hasil_usd:,.2f} USD")
+                print(f"Saldo setara dengan: €{hasil_eur:,.2f} EUR")
             else:
                 print("Gagal terhubung ke server kurs.")
+
                 
         elif pilihan == "4":
             print("Terima kasih! Program selesai.")
